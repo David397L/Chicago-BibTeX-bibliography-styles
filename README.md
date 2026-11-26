@@ -11,6 +11,6 @@ This new, up-to-date style file contains support for including DOIs/URLs and for
 
 I'm aware that some publications may request a Chicago author-date format without quotation marks around the titles of journal articles, book chapters, etc., and for these titles in Sentence case instead of Title Case. To that end, feedback and suggestions are always welcome. I have not overlooked the "notes and bibliography" version, although I think that might take me a little while yet.
 
-So, if you do use this file, please consider giving me a star if you liked the results, or let me know if you didn't. If you would like to develop anything further, please make a pull request.
+So, if you do use this file, please consider giving me a star if you liked the results, or let me know if you didn't (I hope they are helpful, but I know they are not perfect). If you would like to develop anything further, please make a pull request.
 
 Happy BibTeXing!
